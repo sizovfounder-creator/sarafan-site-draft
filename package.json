@@ -1,0 +1,7 @@
+{
+  "name": "sarafan-site-draft",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs index.html" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}
